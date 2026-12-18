@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Coinbase (US) public API, recorded hourly by Harmonic",
-  "generatedUtc": "2026-12-18T22:07:40Z",
+  "generatedUtc": "2026-12-18T23:07:40Z",
   "perps": {
     "BTC": {
       "instrument": "BIP-20DEC30-CDE",
@@ -16,14 +16,14 @@
       },
       "averages": {
         "1D": {
-          "annualizedPct": 5.0005,
-          "hoursStored": 24,
+          "annualizedPct": 5.332173913043478,
+          "hoursStored": 23,
           "hoursInWindow": 24,
           "ready": true
         },
         "3D": {
-          "annualizedPct": 5.840000000000004,
-          "hoursStored": 72,
+          "annualizedPct": 5.798873239436623,
+          "hoursStored": 71,
           "hoursInWindow": 72,
           "ready": true
         },
@@ -40,8 +40,8 @@
           "ready": true
         },
         "30D": {
-          "annualizedPct": 4.890184357541898,
-          "hoursStored": 716,
+          "annualizedPct": 4.8957986013985995,
+          "hoursStored": 715,
           "hoursInWindow": 720,
           "ready": true
         }
@@ -4150,14 +4150,14 @@
       },
       "averages": {
         "1D": {
-          "annualizedPct": 8.5775,
-          "hoursStored": 24,
+          "annualizedPct": 8.912347826086958,
+          "hoursStored": 23,
           "hoursInWindow": 24,
           "ready": true
         },
         "3D": {
-          "annualizedPct": 7.0566666666666675,
-          "hoursStored": 72,
+          "annualizedPct": 7.131380281690141,
+          "hoursStored": 71,
           "hoursInWindow": 72,
           "ready": true
         },
@@ -4174,8 +4174,8 @@
           "ready": true
         },
         "30D": {
-          "annualizedPct": 2.4785286713286694,
-          "hoursStored": 715,
+          "annualizedPct": 2.4905882352941155,
+          "hoursStored": 714,
           "hoursInWindow": 720,
           "ready": true
         }
