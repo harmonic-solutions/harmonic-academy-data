@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Coinbase (US) public API, recorded hourly by Harmonic",
-  "generatedUtc": "2026-12-24T22:07:40Z",
+  "generatedUtc": "2026-12-24T23:07:40Z",
   "perps": {
     "BTC": {
       "instrument": "BIP-20DEC30-CDE",
@@ -16,32 +16,32 @@
       },
       "averages": {
         "1D": {
-          "annualizedPct": 9.818499999999998,
-          "hoursStored": 24,
+          "annualizedPct": 9.902608695652173,
+          "hoursStored": 23,
           "hoursInWindow": 24,
           "ready": true
         },
         "3D": {
-          "annualizedPct": 10.06183333333333,
-          "hoursStored": 72,
+          "annualizedPct": 10.104845070422531,
+          "hoursStored": 71,
           "hoursInWindow": 72,
           "ready": true
         },
         "7D": {
-          "annualizedPct": 8.114802395209582,
-          "hoursStored": 167,
+          "annualizedPct": 8.179518072289156,
+          "hoursStored": 166,
           "hoursInWindow": 168,
           "ready": true
         },
         "14D": {
-          "annualizedPct": 7.196838323353299,
-          "hoursStored": 334,
+          "annualizedPct": 7.207927927927934,
+          "hoursStored": 333,
           "hoursInWindow": 336,
           "ready": true
         },
         "30D": {
-          "annualizedPct": 6.738837988826808,
-          "hoursStored": 716,
+          "annualizedPct": 6.748262937062929,
+          "hoursStored": 715,
           "hoursInWindow": 720,
           "ready": true
         }
@@ -4722,32 +4722,32 @@
       },
       "averages": {
         "1D": {
-          "annualizedPct": 16.607499999999998,
-          "hoursStored": 24,
+          "annualizedPct": 16.56782608695652,
+          "hoursStored": 23,
           "hoursInWindow": 24,
           "ready": true
         },
         "3D": {
-          "annualizedPct": 15.330000000000004,
-          "hoursStored": 72,
+          "annualizedPct": 15.249802816901413,
+          "hoursStored": 71,
           "hoursInWindow": 72,
           "ready": true
         },
         "7D": {
-          "annualizedPct": 9.997940119760482,
-          "hoursStored": 167,
+          "annualizedPct": 10.052891566265062,
+          "hoursStored": 166,
           "hoursInWindow": 168,
           "ready": true
         },
         "14D": {
-          "annualizedPct": 7.689916167664667,
-          "hoursStored": 334,
+          "annualizedPct": 7.68933333333333,
+          "hoursStored": 333,
           "hoursInWindow": 336,
           "ready": true
         },
         "30D": {
-          "annualizedPct": 5.416273743016761,
-          "hoursStored": 716,
+          "annualizedPct": 5.420173426573427,
+          "hoursStored": 715,
           "hoursInWindow": 720,
           "ready": true
         }
