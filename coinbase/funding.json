@@ -1,46 +1,46 @@
 {
   "schemaVersion": 1,
   "source": "Coinbase (US) public API, recorded hourly by Harmonic",
-  "generatedUtc": "2027-01-02T13:07:40Z",
+  "generatedUtc": "2027-01-02T14:07:40Z",
   "perps": {
     "BTC": {
       "instrument": "BIP-20DEC30-CDE",
       "fundingIntervalHours": 1,
       "firstHourUtc": "2026-11-06T00:00:00Z",
-      "lastHourUtc": "2027-01-02T13:00:00Z",
-      "hoursStored": 1370,
+      "lastHourUtc": "2027-01-02T14:00:00Z",
+      "hoursStored": 1371,
       "latest": {
-        "hourUtc": "2027-01-02T13:00:00Z",
-        "rate": 0.000013,
-        "annualizedPct": 11.388
+        "hourUtc": "2027-01-02T14:00:00Z",
+        "rate": 0.000011,
+        "annualizedPct": 9.636
       },
       "averages": {
         "1D": {
-          "annualizedPct": 9.928,
+          "annualizedPct": 9.8915,
           "hoursStored": 24,
           "hoursInWindow": 24,
           "ready": true
         },
         "3D": {
-          "annualizedPct": 9.821070422535213,
+          "annualizedPct": 9.845746478873242,
           "hoursStored": 71,
           "hoursInWindow": 72,
           "ready": true
         },
         "7D": {
-          "annualizedPct": 10.045149700598802,
+          "annualizedPct": 10.039904191616765,
           "hoursStored": 167,
           "hoursInWindow": 168,
           "ready": true
         },
         "14D": {
-          "annualizedPct": 8.980311377245517,
+          "annualizedPct": 8.969820359281444,
           "hoursStored": 334,
           "hoursInWindow": 336,
           "ready": true
         },
         "30D": {
-          "annualizedPct": 7.912179020979024,
+          "annualizedPct": 7.9085034965035,
           "hoursStored": 715,
           "hoursInWindow": 720,
           "ready": true
@@ -5526,6 +5526,10 @@
         [
           "2027-01-02T13:00:00Z",
           0.000013
+        ],
+        [
+          "2027-01-02T14:00:00Z",
+          0.000011
         ]
       ]
     },
@@ -5533,40 +5537,40 @@
       "instrument": "ETP-20DEC30-CDE",
       "fundingIntervalHours": 1,
       "firstHourUtc": "2026-11-06T00:00:00Z",
-      "lastHourUtc": "2027-01-02T13:00:00Z",
-      "hoursStored": 1369,
+      "lastHourUtc": "2027-01-02T14:00:00Z",
+      "hoursStored": 1370,
       "latest": {
-        "hourUtc": "2027-01-02T13:00:00Z",
-        "rate": 0.000004,
-        "annualizedPct": 3.504
+        "hourUtc": "2027-01-02T14:00:00Z",
+        "rate": 0.000003,
+        "annualizedPct": 2.628
       },
       "averages": {
         "1D": {
-          "annualizedPct": 3.8324999999999996,
+          "annualizedPct": 3.7229999999999994,
           "hoursStored": 24,
           "hoursInWindow": 24,
           "ready": true
         },
         "3D": {
-          "annualizedPct": 5.564450704225355,
+          "annualizedPct": 5.564450704225354,
           "hoursStored": 71,
           "hoursInWindow": 72,
           "ready": true
         },
         "7D": {
-          "annualizedPct": 8.870155688622757,
+          "annualizedPct": 8.807209580838325,
           "hoursStored": 167,
           "hoursInWindow": 168,
           "ready": true
         },
         "14D": {
-          "annualizedPct": 9.87729341317365,
+          "annualizedPct": 9.86680239520958,
           "hoursStored": 334,
           "hoursInWindow": 336,
           "ready": true
         },
         "30D": {
-          "annualizedPct": 7.820290909090915,
+          "annualizedPct": 7.811714685314692,
           "hoursStored": 715,
           "hoursInWindow": 720,
           "ready": true
@@ -11048,6 +11052,10 @@
         [
           "2027-01-02T13:00:00Z",
           0.000004
+        ],
+        [
+          "2027-01-02T14:00:00Z",
+          0.000003
         ]
       ]
     }
